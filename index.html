@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Md Faisal Hayat - Creative Full Stack Developer engineering premium, interactive, and high-performance digital experiences.">
+    <title>Md Faisal Hayat | Full Stack Developer</title>
+    
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css?v=7">
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+    
+    <!-- Smooth Scrolling (Lenis) CDN -->
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    
+    <!-- GSAP & ScrollTrigger CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Premium Glassmorphic Navbar -->
+    <header class="navbar" id="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>FH<span class="logo-accent">/&gt;</span>
+            </a>
+            <nav class="nav-menu" id="nav-navigation">
+                <a href="#home" class="nav-link active" id="link-home">Home</a>
+                <a href="#manifesto" class="nav-link" id="link-manifesto">Manifesto</a>
+                <a href="#projects" class="nav-link" id="link-projects">Projects</a>
+                <a href="#contact" class="nav-link" id="link-contact">Contact</a>
+            </nav>
+            <button class="theme-toggle" id="theme-btn" aria-label="Toggle Theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        <!-- Hero Split Section -->
+        <section id="home" class="hero-split">
+            <!-- Left Half: Image Viewport -->
+            <div class="hero-image-pane" id="image-pane">
+                <div class="image-overlay"></div>
+                <img src="WhatsApp Image 2026-06-27 at 00.53.16.jpeg" alt="Md Faisal Hayat" class="hero-profile-img" id="profile-img">
+                <div class="image-floating-badge">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Available for Freelance & Contract</span>
+                </div>
+            </div>
+
+            <!-- Right Half: Typography & Video -->
+            <div class="hero-content-pane" id="content-pane">
+                <div class="content-wrapper">
+                    <div class="badge-role">WELCOME TO MY DIGITAL REALM</div>
+                    
+                    <h1 class="dev-title" id="dev-title-header">
+                        FULL STACK<br><span class="gradient-text">DEVELOPER</span>
+                    </h1>
+                    
+                    <div class="dev-subtitle" id="dev-subtitle-text">
+                        Hi, I am <span class="highlight-name">Md Faisal Hayat</span>
+                    </div>
+                    
+                    <!-- Touch Interactive Quote -->
+                    <div class="quote-container" id="interactive-quote" role="blockquote">
+                        <!-- Splintered by JS into animatable spans -->
+                        "I don't just write code. I engineer digital experiences that are fast, intuitive, and visually arresting."
+                    </div>
+
+
+                    <!-- Vertical Video Mockup -->
+                    <div class="video-section">
+                        <div class="video-frame" id="vertical-video-frame">
+                            <div class="video-header">
+                                <span class="video-dot"></span>
+                                <span class="video-dot"></span>
+                                <span class="video-dot"></span>
+                            </div>
+                            <video class="hero-video" id="hero-media" autoplay loop muted playsinline>
+                                <source src="A_cyber_boy_running_through_th.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <div class="video-overlay-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 01: Manifesto Section -->
+        <section id="manifesto" class="manifesto-section">
+            <div class="manifesto-container">
+                <div class="manifesto-meta">
+                    <span class="manifesto-number">01</span>
+                    <div class="manifesto-line"></div>
+                    <span class="manifesto-badge">Manifesto</span>
+                </div>
+                <div class="manifesto-content">
+                    <p class="manifesto-text" id="manifesto-text-reveal">
+                        I build software that bridges the gap between complex problems and elegant solutions. As a full-stack developer, I engineer robust, end-to-end systems—from powerful backend logic in Python, C++, and Java to clean, intuitive user interfaces. Whether integrating AI to automate daily workflows or deploying responsive cloud applications, my focus is always on creating intelligent, frictionless tools that solve real-world friction. I don't just write code; I engineer systems that work.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 02: Selected Works (Horizontal Scroll) -->
+        <section id="projects" class="projects-section">
+            <div class="projects-header">
+                <div class="projects-header-left">
+                    <span class="projects-number">02</span>
+                    <div class="projects-line"></div>
+                    <span class="projects-badge">Selected Works</span>
+                </div>
+                <h2 class="projects-title">Featured Projects</h2>
+            </div>
+            
+            <div class="projects-track-container">
+                <div class="projects-track" id="projects-horizontal-track">
+                    
+                    <!-- Card 1: inamigos -->
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop" alt="inamigos" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <p class="project-category">Social Platform</p>
+                                    <h3 class="project-card-title">inamigos</h3>
+                                    <p class="project-description">A feature-rich social networking platform with real-time interactions, built with modern web technologies and an MIT-licensed open-source codebase.</p>
+                                    <div class="project-links">
+                                        <a href="https://jarvis-ruler.github.io/inamigos/" class="project-link-btn" target="_blank">Live Demo <span class="arrow">↗</span></a>
+                                        <a href="https://github.com/Jarvis-ruler/inamigos" class="project-link-btn secondary" target="_blank">GitHub</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div class="project-info">
+                                <span class="project-year">2026</span>
+                                <h4 class="project-name">inamigos</h4>
+                            </div>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: my-portfolio -->
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop" alt="my-portfolio" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <p class="project-category">Personal Portfolio</p>
+                                    <h3 class="project-card-title">My Portfolio</h3>
+                                    <p class="project-description">A personal portfolio website showcasing my development journey, skills, and projects with a sleek, responsive design.</p>
+                                    <div class="project-links">
+                                        <a href="https://jarvis-ruler.github.io/my-portfolio/" class="project-link-btn" target="_blank">Live Demo <span class="arrow">↗</span></a>
+                                        <a href="https://github.com/Jarvis-ruler/my-portfolio" class="project-link-btn secondary" target="_blank">GitHub</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div class="project-info">
+                                <span class="project-year">2026</span>
+                                <h4 class="project-name">My Portfolio</h4>
+                            </div>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: all_in_one -->
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" alt="all_in_one" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <p class="project-category">Multi-Tool Web App</p>
+                                    <h3 class="project-card-title">All-in-One Tools</h3>
+                                    <p class="project-description">A production-ready web platform handling PDF operations, image compression, YouTube video downloads, and ZIP file management — all in one place.</p>
+                                    <div class="project-links">
+                                        <a href="https://jarvis-ruler.github.io/all_in_one/" class="project-link-btn" target="_blank">Live Demo <span class="arrow">↗</span></a>
+                                        <a href="https://github.com/Jarvis-ruler/all_in_one" class="project-link-btn secondary" target="_blank">GitHub</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div class="project-info">
+                                <span class="project-year">2026</span>
+                                <h4 class="project-name">All-in-One Tools</h4>
+                            </div>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">MIT</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: invigipro2.0 -->
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop" alt="invigipro2.0" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <p class="project-category">EdTech Platform</p>
+                                    <h3 class="project-card-title">InvigiPro 2.0</h3>
+                                    <p class="project-description">An advanced exam proctoring and invigilation platform v2.0, featuring enhanced monitoring, real-time detection, and a robust admin dashboard.</p>
+                                    <div class="project-links">
+                                        <a href="https://github.com/Jarvis-ruler/invigipro2.0" class="project-link-btn" target="_blank">View Project <span class="arrow">↗</span></a>
+                                        <a href="https://github.com/Jarvis-ruler/invigipro2.0" class="project-link-btn secondary" target="_blank">GitHub</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div class="project-info">
+                                <span class="project-year">2026</span>
+                                <h4 class="project-name">InvigiPro 2.0</h4>
+                            </div>
+                            <div class="project-tags">
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">EdTech</span>
+                                <span class="project-tag">Proctoring</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: invigipro -->
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800&auto=format&fit=crop" alt="invigipro" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <p class="project-category">EdTech Platform</p>
+                                    <h3 class="project-card-title">InvigiPro</h3>
+                                    <p class="project-description">The original exam invigilation and proctoring system — a JavaScript-powered solution for secure, automated online examination monitoring.</p>
+                                    <div class="project-links">
+                                        <a href="https://github.com/Jarvis-ruler/invigipro" class="project-link-btn" target="_blank">View Project <span class="arrow">↗</span></a>
+                                        <a href="https://github.com/Jarvis-ruler/invigipro" class="project-link-btn secondary" target="_blank">GitHub</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div class="project-info">
+                                <span class="project-year">2026</span>
+                                <h4 class="project-name">InvigiPro</h4>
+                            </div>
+                            <div class="project-tags">
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">Monitoring</span>
+                                <span class="project-tag">Security</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Codesync2.0 -->
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Codesync2.0" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <p class="project-category">Automation Tool</p>
+                                    <h3 class="project-card-title">CodeSync 2.0</h3>
+                                    <p class="project-description">The fully automated evolution of CodeSync — a Python-powered tool that completely automates assignment submission tasks with zero manual effort.</p>
+                                    <div class="project-links">
+                                        <a href="https://github.com/Jarvis-ruler/Codesync2.0" class="project-link-btn" target="_blank">View Project <span class="arrow">↗</span></a>
+                                        <a href="https://github.com/Jarvis-ruler/Codesync2.0" class="project-link-btn secondary" target="_blank">GitHub</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div class="project-info">
+                                <span class="project-year">2026</span>
+                                <h4 class="project-name">CodeSync 2.0</h4>
+                            </div>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">Automation</span>
+                                <span class="project-tag">CLI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7: CodeSync -->
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=800&auto=format&fit=crop" alt="CodeSync" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <p class="project-category">Developer Tool</p>
+                                    <h3 class="project-card-title">CodeSync</h3>
+                                    <p class="project-description">A weekend project turned essential tool — automates the repetitive work of assignment submissions, making the process effortless and error-free.</p>
+                                    <div class="project-links">
+                                        <a href="https://github.com/Jarvis-ruler/CodeSync" class="project-link-btn" target="_blank">View Project <span class="arrow">↗</span></a>
+                                        <a href="https://github.com/Jarvis-ruler/CodeSync" class="project-link-btn secondary" target="_blank">GitHub</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div class="project-info">
+                                <span class="project-year">2026</span>
+                                <h4 class="project-name">CodeSync</h4>
+                            </div>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">Scripts</span>
+                                <span class="project-tag">Productivity</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8: earnrshub -->
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?q=80&w=800&auto=format&fit=crop" alt="earnrshub" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <p class="project-category">Learning Platform</p>
+                                    <h3 class="project-card-title">EarnrsHub</h3>
+                                    <p class="project-description">A curated learning hub featuring awesome projects and resources — designed to help developers discover, learn, and build with real-world examples.</p>
+                                    <div class="project-links">
+                                        <a href="https://github.com/Jarvis-ruler/earnrshub" class="project-link-btn" target="_blank">View Project <span class="arrow">↗</span></a>
+                                        <a href="https://github.com/Jarvis-ruler/earnrshub" class="project-link-btn secondary" target="_blank">GitHub</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div class="project-info">
+                                <span class="project-year">2025</span>
+                                <h4 class="project-name">EarnrsHub</h4>
+                            </div>
+                            <div class="project-tags">
+                                <span class="project-tag">Open Source</span>
+                                <span class="project-tag">Learning</span>
+                                <span class="project-tag">Community</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 03: Services Section (Split Sticky Highlight) -->
+        <section id="services" class="services-section">
+            <div class="services-container">
+                <div class="services-sidebar">
+                    <div class="services-meta">
+                        <span class="services-number">03</span>
+                        <div class="services-line"></div>
+                        <span class="services-badge">Services</span>
+                    </div>
+                    <h2 class="services-heading">Areas of<br>Expertise</h2>
+                </div>
+                <div class="services-list">
+                    <div class="service-item" id="service-web">
+                        <h3 class="service-title">Web Design & Dev</h3>
+                        <p class="service-desc">Crafting high-performing, premium websites that load instantly, look stunning, and convert with impact. Built with Next.js, GSAP, and Lenis.</p>
+                        <div class="service-item-line"></div>
+                    </div>
+                    <div class="service-item" id="service-app">
+                        <h3 class="service-title">App Design & Dev</h3>
+                        <p class="service-desc">Engineering robust, end-to-end mobile applications with clean architecture, fluid micro-animations, and intuitive native user interfaces.</p>
+                        <div class="service-item-line"></div>
+                    </div>
+                    <div class="service-item" id="service-ai">
+                        <h3 class="service-title">AI Automations</h3>
+                        <p class="service-desc">Integrating advanced artificial intelligence models into your daily workflow, automating repetitive tasks, and building intelligent system tools.</p>
+                        <div class="service-item-line"></div>
+                    </div>
+                    <div class="service-item" id="service-uiux">
+                        <h3 class="service-title">UI/UX Design</h3>
+                        <p class="service-desc">Designing user-centered digital products grounded in deep research, clean wireframes, interactive prototypes, and premium modern aesthetics.</p>
+                        <div class="service-item-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 04: Quote & Illustration Section -->
+        <section id="quote-page" class="quote-page-section">
+            <div class="quote-page-container">
+                <!-- Left: Stable Image -->
+                <div class="quote-page-left">
+                    <div class="quote-page-image-wrapper">
+                        <img src="Gemini_Generated_Image_hndpizhndpizhndp.png" alt="Creative Illustration" class="quote-page-image">
+                    </div>
+                </div>
+                <!-- Right: Word-by-Word Text -->
+                <div class="quote-page-right">
+                    <h2 class="quote-page-text" id="quote-reveal-text">
+                        Creative Mind. Disciplined Grind. I bridge the gap between imagination and reality.
+                    </h2>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 05: Tech Stack Section -->
+        <section id="tech" class="tech-section">
+            <div class="tech-container">
+                <!-- Left: Big Bold Title on different lines -->
+                <div class="tech-sidebar">
+                    <div class="tech-meta">
+                        <span class="tech-number">05</span>
+                        <div class="tech-line"></div>
+                        <span class="tech-badge">Skills</span>
+                    </div>
+                    <h2 class="tech-heading">My<br>Tech<br>Stack</h2>
+                    <p class="tech-subtitle">A curated set of technologies I leverage to build robust, high-performance systems. Every tool is selected to guarantee maximum speed, security, and a frictionless user experience.</p>
+                </div>
+                
+                <!-- Right: Scrolling Tech Words (No Symbols) -->
+                <div class="tech-scroller-wrapper">
+                    <!-- Row 1: Moves Left -->
+                    <div class="tech-scroller-row row-1" id="tech-row-1">
+                        <div class="tech-word" data-word="Python">Python</div>
+                        <div class="tech-word" data-word="Java">Java</div>
+                        <div class="tech-word" data-word="HTML5">HTML5</div>
+                        <div class="tech-word" data-word="CSS3">CSS3</div>
+                        <div class="tech-word" data-word="React">React</div>
+                        <div class="tech-word" data-word="Node.js">Node.js</div>
+                        <div class="tech-word" data-word="Angular">Angular</div>
+                    </div>
+                    <!-- Row 2: Moves Right -->
+                    <div class="tech-scroller-row row-2" id="tech-row-2">
+                        <div class="tech-word" data-word="Vercel">Vercel</div>
+                        <div class="tech-word" data-word="GSAP">GSAP</div>
+                        <div class="tech-word" data-word="Lenis">Lenis</div>
+                        <div class="tech-word" data-word="C++">C++</div>
+                        <div class="tech-word" data-word="Framer">Framer</div>
+                        <div class="tech-word" data-word="Railway">Railway</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 06: Certifications Section -->
+        <section id="certifications" class="cert-section">
+            <div class="cert-container">
+                <!-- Top: Big Bold Title and Subtitle -->
+                <div class="cert-header">
+                    <div class="cert-meta">
+                        <span class="cert-number">06</span>
+                        <div class="cert-line"></div>
+                        <span class="cert-badge">Credentials</span>
+                    </div>
+                    <h2 class="cert-heading">Certifications</h2>
+                    <p class="cert-subtitle">Professional credentials from world-class institutions, validating my expertise in data-driven systems engineering, security architectures, and analytical problem-solving.</p>
+                </div>
+                
+                <!-- Bottom: Credentials List -->
+                <div class="cert-list">
+                    <!-- Cert 1 -->
+                    <div class="cert-item">
+                        <span class="cert-issuer">IBM</span>
+                        <h3 class="cert-title">Data Science Professional</h3>
+                        <p class="cert-desc">Specializing in machine learning algorithms, data analysis pipelines, and predictive modeling to drive business decisions.</p>
+                        <div class="cert-item-line"></div>
+                    </div>
+                    <!-- Cert 2 -->
+                    <div class="cert-item">
+                        <span class="cert-issuer">University of London</span>
+                        <h3 class="cert-title">Computer Security</h3>
+                        <p class="cert-desc">Validating expertise in cryptography, network defense protocols, risk management, and secure coding practices.</p>
+                        <div class="cert-item-line"></div>
+                    </div>
+                    <!-- Cert 3 -->
+                    <div class="cert-item">
+                        <span class="cert-issuer">Google</span>
+                        <h3 class="cert-title">Foundations: Data, Data, Everywhere</h3>
+                        <p class="cert-desc">Advanced grounding in the data lifecycle, SQL database querying, spreadsheet analysis, and analytical thinking.</p>
+                        <div class="cert-item-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 07: Let's Connect Section -->
+        <section id="connect" class="connect-section">
+            <div class="connect-container">
+                <!-- Left: Big Bold Title, Email & Form -->
+                <div class="connect-header">
+                    <div class="connect-meta">
+                        <span class="connect-number">07</span>
+                        <div class="connect-line"></div>
+                        <span class="connect-badge">Contact</span>
+                    </div>
+                    <h2 class="connect-heading">Let's<br>Connect</h2>
+                    <p class="connect-subtitle">Have a project in mind or want to build something extraordinary? Reach out and let's make it happen.</p>
+                    <a href="mailto:builtuntilyoubreak@gmail.com" class="connect-email">builtuntilyoubreak@gmail.com</a>
+                    
+                    <!-- Interactive Contact Form -->
+                    <div class="connect-form-wrapper">
+                        <div class="form-group">
+                            <label for="client-email" class="form-label">Your Email</label>
+                            <input type="email" id="client-email" class="form-input" placeholder="hello@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <span class="form-label">I'm looking for help with:</span>
+                            <div class="connect-services-grid">
+                                <button type="button" class="service-pill" data-service="Web Development">Web Development</button>
+                                <button type="button" class="service-pill" data-service="App Development">App Development</button>
+                                <button type="button" class="service-pill" data-service="UI/UX Design">UI/UX Design</button>
+                            </div>
+                        </div>
+                        
+                        <button type="button" id="send-mail-btn" class="send-btn">
+                            <span>Send Mail</span>
+                            <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M1.61 21.06L22.07 12 1.61 2.94 1.6 10.3l14.55 1.7-14.55 1.7z"/></svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Right: Physics Playground Container (Wider) -->
+                <div class="physics-wrapper">
+                    <p class="physics-title">Interactive Gravity Playground — Drag & Toss the Elements</p>
+                    <div id="physics-container" class="physics-container"></div>
+                </div>
+            </div>
+            
+            </div>
+        </section>
+        
+        <!-- Section 08: Scrolling Text Page -->
+        <section id="marquee-page" class="marquee-page-section">
+            <div class="word-reveal-wrapper">
+                <h2 id="word-reveal-text" class="word-reveal-text"></h2>
+            </div>
+        </section>
+        
+        <!-- Section 08: Footer Section -->
+        <footer class="portfolio-footer">
+            <div class="footer-container">
+                <div class="footer-left">
+                    <p class="footer-copy">&copy; 2026. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <div class="footer-links">
+                        <a href="https://github.com/Jarvis-ruler" target="_blank" class="footer-link">GitHub</a>
+                        <a href="https://www.linkedin.com/feed/" target="_blank" class="footer-link">LinkedIn</a>
+                        <a href="https://www.instagram.com/_fxxsxl_/" target="_blank" class="footer-link">Instagram</a>
+                        <a href="mailto:builtuntilyoubreak@gmail.com" class="footer-link">Email</a>
+                    </div>
+                    <div class="footer-time">
+                        <span class="time-dot"></span>
+                        <span id="footer-clock" class="footer-clock">00:00:00 AM</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom Moving Tag (Marquee) -->
+            <div class="bottom-ticker-container">
+                <div class="bottom-ticker-track">
+                    <div class="bottom-ticker-content">
+                        FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> 
+                    </div>
+                    <div class="bottom-ticker-content" aria-hidden="true">
+                        FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> FAISAL SINCE 2006 <span class="ticker-dot">&bull;</span> 
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Custom Cursor Elements -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-ring" id="cursor-ring"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="script.js?v=6"></script>
+</body>
+</html>
