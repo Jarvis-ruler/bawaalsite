@@ -37,12 +37,34 @@ document.addEventListener('DOMContentLoaded', () => {
     // Set initial theme
     document.documentElement.setAttribute('data-theme', currentTheme);
 
-    themeBtn.addEventListener('click', () => {
-        const theme = document.documentElement.getAttribute('data-theme');
-        const newTheme = theme === 'light' ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', newTheme);
-        localStorage.setItem('theme', newTheme);
-    });
+    if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+            const theme = document.documentElement.getAttribute('data-theme');
+            const newTheme = theme === 'light' ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        });
+    }
+
+    // 1b. Mobile Navigation Drawer Toggle Logic
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const navNavigation = document.getElementById('nav-navigation');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    if (mobileMenuBtn && navNavigation) {
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenuBtn.classList.toggle('active');
+            navNavigation.classList.toggle('is-open');
+        });
+
+        // Close mobile drawer when a navigation link is tapped
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenuBtn.classList.remove('active');
+                navNavigation.classList.remove('is-open');
+            });
+        });
+    }
 
     // 2. Navbar Scrolling Logic
     const header = document.getElementById('main-header');
@@ -429,14 +451,15 @@ document.addEventListener('DOMContentLoaded', () => {
             gsap.from(certItems, {
                 scrollTrigger: {
                     trigger: certSection,
-                    start: 'top bottom', // Trigger as soon as the top of the section enters the bottom of the viewport
+                    start: 'top 90%', // Triggers reliably when section comes into viewport
                     toggleActions: 'play none none none'
                 },
                 y: 30,
                 opacity: 0,
                 duration: 0.8,
-                stagger: 0.1,
-                ease: 'power3.out'
+                stagger: 0.15,
+                ease: 'power3.out',
+                clearProps: 'opacity,transform' // Ensures items are always fully visible regardless of nav clicks or scroll triggers
             });
         }
     }
@@ -753,6 +776,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof ScrollTrigger !== 'undefined') {
         ScrollTrigger.refresh();
     }
+
+    // Refresh again after full window load (images & fonts loaded)
+    window.addEventListener('load', () => {
+        if (typeof ScrollTrigger !== 'undefined') {
+            ScrollTrigger.refresh();
+        }
+    });
     
     // Initial run
     handleNavbarScroll();

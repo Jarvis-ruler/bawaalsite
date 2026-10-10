@@ -518,9 +518,76 @@ body {
     }
 }
 
+.nav-right-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: 1px solid var(--glass-border);
+    color: var(--text-primary);
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 8px;
+    width: 40px;
+    height: 40px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    z-index: 1001;
+}
+
+.hamburger-line {
+    width: 20px;
+    height: 2px;
+    background-color: var(--text-primary);
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.mobile-menu-toggle.active .hamburger-line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.mobile-menu-toggle.active .hamburger-line:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active .hamburger-line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
 @media (max-width: 768px) {
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
     .nav-menu {
-        display: none; /* In final app, could build a mobile menu, but for now we focus on hero layout */
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 300px;
+        height: 100vh;
+        background: var(--bg-secondary);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+        z-index: 1000;
+        padding: 2rem;
+    }
+
+    .nav-menu.is-open {
+        right: 0;
     }
     
     .nav-container {
@@ -538,6 +605,40 @@ body {
     .dev-subtitle {
         font-size: 1.25rem;
         margin-bottom: 1.5rem;
+    }
+
+    /* Mobile screen padding and text scale optimizations to prevent overlap */
+    .manifesto-section,
+    .projects-section,
+    .services-section,
+    .quote-page-section,
+    .tech-section,
+    .cert-section,
+    .connect-section {
+        padding: 60px 5% !important;
+        min-height: auto !important;
+    }
+
+    .manifesto-text {
+        font-size: 1.5rem;
+        line-height: 1.4;
+    }
+
+    .projects-title,
+    .services-heading,
+    .tech-heading,
+    .cert-heading,
+    .connect-heading {
+        font-size: 2.2rem;
+        letter-spacing: -1px;
+    }
+
+    .tech-word {
+        font-size: 1.8rem;
+    }
+
+    .physics-container {
+        height: 280px;
     }
 }
 
@@ -959,7 +1060,7 @@ body {
    Section 03: Services Section (Split Sticky Highlight Layout)
    ========================================================================== */
 .services-section {
-    height: 100vh; /* Controlled by GSAP pinSpacing */
+    min-height: 100vh;
     width: 100%;
     position: relative;
     background-color: #f6f5f2; /* Warm minimal off-white background */
@@ -968,6 +1069,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 8vh 0;
 }
 
 /* Light/Dark Theme overrides for Services Section */
@@ -1141,7 +1243,7 @@ body {
    Section 04: Quote & Illustration Section (Split Layout)
    ========================================================================== */
 .quote-page-section {
-    height: 100vh; /* Pinned viewport height */
+    min-height: 100vh;
     width: 100%;
     position: relative;
     background-color: #f6f5f2; /* Warm minimal off-white background */
@@ -1150,6 +1252,7 @@ body {
     align-items: center;
     justify-content: center;
     overflow: hidden;
+    padding: 8vh 0;
 }
 
 /* Light Theme overrides for Quote Page Section */
@@ -1244,7 +1347,7 @@ body {
    Section 05: Tech Stack Section (Horizontal Scroller)
    ========================================================================== */
 .tech-section {
-    height: 100vh; /* Pinned viewport height */
+    min-height: 100vh;
     width: 100%;
     position: relative;
     background-color: #0a0a0c; /* Pinned dark background for rhythm */
@@ -1253,6 +1356,7 @@ body {
     align-items: center;
     justify-content: center;
     overflow: hidden;
+    padding: 8vh 0;
 }
 
 /* Light Theme overrides for Tech Section */
